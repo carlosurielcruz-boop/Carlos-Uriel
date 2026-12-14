@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101820">
+    <title>Ubicación | PUNTO DE REINICIO</title>
+
+    <link rel="stylesheet" href="ubicacion.css">
+
+    <link rel="icon" type="image/png" href="control.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="fondo"></div>
+
+    <div class="nieve" id="nieve"></div>
+
+    <main class="contenedor">
+
+        <section class="tarjeta-ubicacion">
+
+            <div class="etiqueta">
+                <span class="punto"></span>
+                NUESTRA UBICACIÓN
+            </div>
+
+            <h1>
+                ENCUÉNTRANOS
+                <span>AQUÍ.</span>
+            </h1>
+
+            <p class="descripcion">
+                Visítanos y descubre dónde podemos ayudarte
+                con tus dispositivos, consolas y equipos gamer.
+            </p>
+
+            <div class="mapa-contenedor">
+
+                <iframe
+                    src="https://maps.google.com/maps?q=19.3576848,-99.0002355&z=17&output=embed"
+                    title="Ubicación de PUNTO DE REINICIO"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+            <div class="coordenadas">
+                <span class="icono-ubicacion">⌖</span>
+
+                <div>
+                    <strong>COORDENADAS</strong>
+                    <p>19.3576848, -99.0002355</p>
+                </div>
+            </div>
+
+            <div class="botones">
+
+                <a href="index.html" class="boton boton-regresar">
+                    <span>←</span>
+                    Regresar al inicio
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/place/19%C2%B021'27.7%22N+99%C2%B000'00.9%22W/@19.357685,-99.000235,17z/data=!4m4!3m3!8m2!3d19.3576848!4d-99.0002355"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="boton boton-maps">
+                    Abrir Google Maps
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <div class="controles">
+
+            <button id="modoGaming" class="control" type="button">
+                <span>◈</span>
+                Modo Gaming
+            </button>
+
+            <button id="controlNieve" class="control" type="button">
+                <span>❄</span>
+                Nieve ON
+            </button>
+
+        </div>
+
+        <p class="pie">
+            PUNTO DE REINICIO · TODA FALLA TIENE UN REINICIO.
+        </p>
+
+    </main>
+
+    <script>
+        const contenedorNieve = document.getElementById("nieve");
+        const botonGaming = document.getElementById("modoGaming");
+        const botonNieve = document.getElementById("controlNieve");
+
+        let nieveActiva = true;
+        let modoGaming = false;
+
+        function crearNieve() {
+            contenedorNieve.innerHTML = "";
+
+            for (let i = 0; i < 90; i++) {
+                const copo = document.createElement("span");
+
+                copo.classList.add("copo");
+                copo.textContent = Math.random() > 0.5 ? "❄" : "✦";
+
+                copo.style.left = Math.random() * 100 + "%";
+                copo.style.animationDuration = (5 + Math.random() * 10) + "s";
+                copo.style.animationDelay = (-Math.random() * 15) + "s";
+                copo.style.fontSize = (10 + Math.random() * 17) + "px";
+                copo.style.opacity = (0.35 + Math.random() * 0.65);
+
+                contenedorNieve.appendChild(copo);
+            }
+        }
+
+        botonGaming.addEventListener("click", () => {
+            modoGaming = !modoGaming;
+
+            document.body.classList.toggle("gaming", modoGaming);
+
+            botonGaming.innerHTML = modoGaming
+                ? "<span>◈</span> Modo Normal"
+                : "<span>◈</span> Modo Gaming";
+        });
+
+        botonNieve.addEventListener("click", () => {
+            nieveActiva = !nieveActiva;
+
+            contenedorNieve.classList.toggle("nieve-pausada", !nieveActiva);
+
+            botonNieve.innerHTML = nieveActiva
+                ? "<span>❄</span> Nieve ON"
+                : "<span>❄</span> Nieve OFF";
+        });
+
+        crearNieve();
+    </script>
+
+</body>
+</html>

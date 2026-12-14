@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f1e9">
+    <title>Punto de Reinicio | Taller tecnológico</title>
+    <link rel="icon" type="image/png" href="control.png">
+    <link rel="stylesheet" href="mantenimiento.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="barra" id="barra">
+        <div class="nieve-dashboard" id="nieveDashboard"></div>
+
+        <a href="#inicio" class="marca">
+            <span class="marca-simbolo">PR.</span>
+            <span>PUNTO DE <strong>REINICIO</strong></span>
+        </a>
+
+        <nav class="navegacion" id="navegacion">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#galeria">Galería</a>
+            <a href="#proceso">Proceso</a>
+            <a href="#comunidad">Comunidad</a>
+        </nav>
+
+        <div class="acciones">
+            <button class="boton-modo" id="modoGaming" type="button" aria-pressed="false">
+                <span>◈</span> Modo Gaming
+            </button>
+
+            <button class="boton-sonido" id="sonido" type="button">
+                ♫ Sonido ON
+            </button>
+
+            <a href="formulario.html" class="boton-cita">
+                Agendar cita <span>↗</span>
+            </a>
+        </div>
+
+        <button class="menu-movil" id="menu" type="button" aria-label="Abrir menú">
+            ☰
+        </button>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <video class="video-fondo" autoplay muted loop playsinline preload="auto">
+                <source src="gaming.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-capa"></div>
+
+            <div class="hero-contenido">
+                <div class="hero-etiqueta">
+                    <span></span>
+                    TALLER DE TECNOLOGÍA Y REPARACIÓN
+                </div>
+
+                <p class="hero-pretexto">NO DES POR PERDIDO TU EQUIPO.</p>
+
+                <h1>
+                    TODA FALLA<br>
+                    TIENE UN<br>
+                    <span>REINICIO.</span>
+                </h1>
+
+                <p class="hero-descripcion">
+                    Reparación de controles, mantenimiento de computadoras
+                    y soluciones técnicas para que vuelvas a disfrutar
+                    de tus dispositivos.
+                </p>
+
+                <div class="hero-botones">
+                    <a href="formulario.html" class="boton-naranja">
+                        Solicitar servicio <span>↗</span>
+                    </a>
+
+                    <a href="#servicios" class="boton-texto">
+                        Conocer servicios <span>↓</span>
+                    </a>
+                </div>
+
+                <div class="hero-pie">
+                    <span>REPARAR · MEJORAR · VOLVER A JUGAR</span>
+                </div>
+            </div>
+
+            <div class="hero-lateral">
+                <span>TECNOLOGÍA QUE VUELVE A FUNCIONAR</span>
+                <span class="hero-linea"></span>
+            </div>
+        </section>
+
+        <section class="introduccion seccion">
+            <div class="intro-numero">SOBRE NOSOTROS</div>
+
+            <div class="intro-contenido">
+                <h2>
+                    No necesitas<br>
+                    un equipo nuevo.<br>
+                    <span>Necesitas una solución.</span>
+                </h2>
+
+                <div class="intro-texto">
+                    <p>
+                        En Punto de Reinicio creemos que cada dispositivo
+                        merece una segunda oportunidad. Nos enfocamos en
+                        identificar problemas y ofrecer alternativas
+                        para recuperar el funcionamiento de tus equipos.
+                    </p>
+
+                    <a href="#proceso" class="enlace-flecha">
+                        Conoce cómo trabajamos <span>↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="servicios seccion" id="servicios">
+            <div class="seccion-encabezado">
+                <div>
+                    <span class="etiqueta-seccion">LO QUE HACEMOS</span>
+                    <h2>
+                        Soluciones para<br>
+                        seguir conectado.
+                    </h2>
+                </div>
+
+                <p>
+                    Desde un control que presenta drift hasta una
+                    computadora que necesita mantenimiento.
+                </p>
+            </div>
+
+            <div class="servicios-grid">
+                <article class="servicio servicio-grande">
+                    <div class="servicio-imagen">
+                        <img src="https://images.unsplash.com/photo-1603481546238-487240415921?auto=format&fit=crop&w=1100&q=85" alt="Control de videojuegos">
+                    </div>
+
+                    <div class="servicio-info">
+                        <span>GAMING</span>
+                        <h3>Reparación de controles</h3>
+                        <p>
+                            Drift, botones, gatillos, sticks analógicos,
+                            conectividad y otras fallas.
+                        </p>
+                        <a href="formulario.html">Solicitar revisión ↗</a>
+                    </div>
+                </article>
+
+                <article class="servicio servicio-vertical">
+                    <div class="servicio-imagen">
+                        <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=85" alt="Componentes internos de una computadora">
+                    </div>
+
+                    <div class="servicio-info">
+                        <span>COMPUTACIÓN</span>
+                        <h3>Mantenimiento de PC</h3>
+                        <p>
+                            Limpieza, revisión de componentes,
+                            optimización y mantenimiento preventivo.
+                        </p>
+                        <a href="formulario.html">Solicitar revisión ↗</a>
+                    </div>
+                </article>
+
+                <article class="servicio servicio-horizontal">
+                    <div class="servicio-imagen">
+                        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=85" alt="Trabajo técnico y revisión de equipo">
+                    </div>
+
+                    <div class="servicio-info">
+                        <span>SOPORTE</span>
+                        <h3>Diagnóstico técnico</h3>
+                        <p>
+                            Revisamos los síntomas de tu equipo y te
+                            orientamos sobre las posibles soluciones.
+                        </p>
+                        <a href="formulario.html">Consultar diagnóstico ↗</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="frase">
+            <div class="frase-fondo">
+                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1800&q=85" alt="Espacio de videojuegos y tecnología">
+            </div>
+
+            <div class="frase-contenido">
+                <span>NO ES EL FINAL DE LA PARTIDA.</span>
+
+                <h2>
+                    ES MOMENTO<br>
+                    DE VOLVER<br>
+                    <em>A EMPEZAR.</em>
+                </h2>
+
+                <a href="formulario.html" class="boton-naranja">
+                    Agenda tu reparación ↗
+                </a>
+            </div>
+        </section>
+
+        <section class="galeria seccion" id="galeria">
+            <div class="seccion-encabezado">
+                <div>
+                    <span class="etiqueta-seccion">UNIVERSO TECNOLÓGICO</span>
+                    <h2>
+                        Pasión por cada<br>
+                        detalle.
+                    </h2>
+                </div>
+
+                <p>
+                    Un vistazo al mundo del hardware, los videojuegos
+                    y la tecnología.
+                </p>
+            </div>
+
+            <div class="galeria-grid">
+                <figure class="foto foto-uno">
+                    <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1000&q=85" alt="Computadora gamer y componentes">
+                    <figcaption>HARDWARE</figcaption>
+                </figure>
+
+                <figure class="foto foto-dos">
+                    <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1000&q=85" alt="Estación de videojuegos">
+                    <figcaption>GAMING</figcaption>
+                </figure>
+
+                <figure class="foto foto-tres">
+                    <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=85" alt="Ensamblaje de computadora">
+                    <figcaption>COMPONENTES</figcaption>
+                </figure>
+            </div>
+
+            <div class="boton-catalogo-contenedor">
+                <a href="catalogo.html" class="boton-catalogo">
+                    Ir a venta del catálogo <span>↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="proceso seccion" id="proceso">
+            <div class="proceso-titulo">
+                <span class="etiqueta-seccion">04 — CÓMO FUNCIONA</span>
+                <h2>
+                    Tu reparación,<br>
+                    paso a paso.
+                </h2>
+            </div>
+
+            <div class="pasos">
+                <article class="paso">
+                    <span class="paso-numero">1</span>
+                    <div>
+                        <h3>Agenda tu cita</h3>
+                        <p>
+                            Completa el formulario y cuéntanos
+                            qué sucede con tu dispositivo.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="paso">
+                    <span class="paso-numero">2</span>
+                    <div>
+                        <h3>Revisamos tu equipo</h3>
+                        <p>
+                            Identificamos el problema y las posibles
+                            alternativas de reparación.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="paso">
+                    <span class="paso-numero">3</span>
+                    <div>
+                        <h3>Recibes una solución</h3>
+                        <p>
+                            Te informamos el procedimiento, costo
+                            y tiempo estimado antes de realizar el trabajo.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="comunidad seccion" id="comunidad">
+            <div class="comunidad-texto">
+                <span class="etiqueta-seccion">05 — COMUNIDAD</span>
+                <h2>
+                    La tecnología<br>
+                    también se<br>
+                    <span>comparte.</span>
+                </h2>
+                <p>
+                    Explora comunidades donde puedes encontrar
+                    información, consejos y personas interesadas
+                    en reparación y soporte técnico.
+                </p>
+            </div>
+
+            <div class="comunidad-enlaces">
+                <a target="_blank" rel="noopener" href="https://www.facebook.com/search/groups/?q=reparacion%20de%20controles%20xbox">
+                    <span class="facebook-icono">f</span>
+                    <span>
+                        <strong>Reparación de controles Xbox</strong>
+                        <small>Buscar grupos de reparación</small>
+                    </span>
+                    <b>↗</b>
+                </a>
+
+                <a target="_blank" rel="noopener" href="https://www.facebook.com/search/groups/?q=reparacion%20de%20controles%20videojuegos">
+                    <span class="facebook-icono">f</span>
+                    <span>
+                        <strong>Reparación de videojuegos</strong>
+                        <small>Buscar comunidades gamer</small>
+                    </span>
+                    <b>↗</b>
+                </a>
+
+                <a target="_blank" rel="noopener" href="https://www.facebook.com/search/groups/?q=reparacion%20de%20computadoras">
+                    <span class="facebook-icono">f</span>
+                    <span>
+                        <strong>Soporte y reparación de PC</strong>
+                        <small>Buscar grupos de técnicos</small>
+                    </span>
+                    <b>↗</b>
+                </a>
+
+                <p class="nota-comunidad">
+                    Los enlaces llevan a búsquedas de grupos en Facebook.
+                    Verifica cada comunidad antes de participar.
+                </p>
+            </div>
+        </section>
+
+        <section class="cierre">
+            <span>¿TU EQUIPO NECESITA UNA SEGUNDA OPORTUNIDAD?</span>
+            <h2>VAMOS A <em>REINICIARLO.</em></h2>
+            <a href="formulario.html" class="boton-naranja">
+                Agendar una cita <span>↗</span>
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#inicio" class="marca">
+            <span class="marca-simbolo">PR.</span>
+            <span>PUNTO DE <strong>REINICIO</strong></span>
+        </a>
+
+        <p>
+            Carlos Uriel Cruz Huerta |  carlos.uriel.cruz@estudiantxs.uacm.edu.mx  | UNIVERSIDAD AUTÓNOMA DE LA CIUDAD DE MÉXICO
+        </p>
+
+        <a href="ubicacion.html" class="boton-ubicacion">
+            Ubicación del lugar <span>↗</span>
+        </a>
+
+        <a href="#inicio" class="volver">VOLVER ARRIBA ↑</a>
+    </footer>
+
+    <script>
+        const botonSonido = document.getElementById("sonido");
+        const botonMenu = document.getElementById("menu");
+        const navegacion = document.getElementById("navegacion");
+        const botonModo = document.getElementById("modoGaming");
+        const barra = document.getElementById("barra");
+        const nieveDashboard = document.getElementById("nieveDashboard");
+
+        let sonidoActivo = true;
+        let audio;
+        let modoGamingActivo = false;
+
+        function reproducirSonido(tipo = "click") {
+            if (!sonidoActivo) return;
+
+            const AudioContext = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContext) return;
+
+            audio = audio || new AudioContext();
+
+            if (audio.state === "suspended") {
+                audio.resume();
+            }
+
+            const ahora = audio.currentTime;
+            const oscilador = audio.createOscillator();
+            const volumen = audio.createGain();
+
+            oscilador.type = "sine";
+            oscilador.frequency.setValueAtTime(tipo === "hover" ? 600 : 380, ahora);
+            oscilador.frequency.exponentialRampToValueAtTime(tipo === "hover" ? 850 : 760, ahora + 0.08);
+
+            volumen.gain.setValueAtTime(0.0001, ahora);
+            volumen.gain.exponentialRampToValueAtTime(0.045, ahora + 0.01);
+            volumen.gain.exponentialRampToValueAtTime(0.0001, ahora + 0.14);
+
+            oscilador.connect(volumen);
+            volumen.connect(audio.destination);
+
+            oscilador.start(ahora);
+            oscilador.stop(ahora + 0.15);
+        }
+
+        document.addEventListener("click", evento => {
+            if (evento.target.closest("a, button")) {
+                reproducirSonido();
+            }
+        });
+
+        botonSonido.addEventListener("click", () => {
+            sonidoActivo = !sonidoActivo;
+
+            botonSonido.textContent = sonidoActivo ? "♫ Sonido ON" : "♫ Sonido OFF";
+            botonSonido.setAttribute("aria-pressed", String(sonidoActivo));
+
+            if (sonidoActivo) {
+                reproducirSonido();
+            }
+        });
+
+        botonModo.addEventListener("click", () => {
+            modoGamingActivo = !modoGamingActivo;
+
+            document.body.classList.toggle("modo-gaming", modoGamingActivo);
+
+            botonModo.innerHTML = modoGamingActivo
+                ? "<span>◈</span> Modo normal"
+                : "<span>◈</span> Modo Gaming";
+
+            botonModo.setAttribute("aria-pressed", String(modoGamingActivo));
+
+            reproducirSonido();
+        });
+
+        document.querySelectorAll(".servicio, .foto").forEach(elemento => {
+            elemento.addEventListener("mouseenter", () => {
+                reproducirSonido("hover");
+            });
+        });
+
+        botonMenu.addEventListener("click", () => {
+            navegacion.classList.toggle("mostrar");
+            botonMenu.textContent = navegacion.classList.contains("mostrar") ? "×" : "☰";
+        });
+
+        document.querySelectorAll(".navegacion a").forEach(enlace => {
+            enlace.addEventListener("click", () => {
+                navegacion.classList.remove("mostrar");
+                botonMenu.textContent = "☰";
+            });
+        });
+
+        const video = document.querySelector(".video-fondo");
+
+        video.addEventListener("error", () => {
+            console.warn("No se pudo cargar gaming.mp4");
+        });
+
+        for (let i = 0; i < 55; i++) {
+            const copo = document.createElement("span");
+            copo.className = "copo";
+            copo.textContent = Math.random() > 0.5 ? "❄" : "✻";
+            copo.style.left = Math.random() * 100 + "%";
+            copo.style.animationDuration = 3 + Math.random() * 6 + "s";
+            copo.style.animationDelay = Math.random() * 7 + "s";
+            copo.style.fontSize = 10 + Math.random() * 17 + "px";
+            copo.style.setProperty("--desplazamiento", Math.random() * 100 - 50 + "px");
+            nieveDashboard.appendChild(copo);
+        }
+    </script>
+
+</body>
+</html>

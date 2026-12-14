@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar cita | Punto de Reinicio</title>
+    
+    <link rel="icon" type="image/png" href="control.png">
+    <link rel="stylesheet" href="formulario.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="barra">
+        <a href="index.html" class="marca">
+            <span class="marca-icono">PR</span>
+            <span>PUNTO DE <strong>REINICIO</strong></span>
+        </a>
+
+        <a href="index.html" class="volver">
+            <span>←</span> Regresar al inicio
+        </a>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="encabezado">
+            <span class="etiqueta">SERVICIO TÉCNICO GAMER</span>
+            <h1>Agenda tu <span>cita.</span></h1>
+            <p>
+                Cuéntanos qué problema presenta tu equipo.
+                Nosotros nos encargamos de ayudarte.
+            </p>
+        </section>
+
+        <section class="formulario-contenedor">
+
+            <div class="formulario-lateral">
+                <div class="lateral-icono">⌘</div>
+
+                <h2>Tu equipo merece una segunda oportunidad.</h2>
+
+                <p>
+                    Solicita una revisión para tu dispositivo
+                    y programa una cita con nuestro taller.
+                </p>
+
+                <div class="ventaja">
+                    <span>✓</span>
+                    Atención personalizada
+                </div>
+
+                <div class="ventaja">
+                    <span>✓</span>
+                    Revisión de dispositivos
+                </div>
+
+                <div class="ventaja">
+                    <span>✓</span>
+                    Servicio especializado
+                </div>
+
+                <div class="lateral-decoracion">RESTART_</div>
+            </div>
+
+            <div class="formulario-principal">
+
+                <div class="formulario-titulo">
+                    <span>01 / SOLICITUD</span>
+                    <h2>Datos de tu cita</h2>
+                    <p>Completa los siguientes campos.</p>
+                </div>
+
+                <form id="formularioCita">
+
+                    <div class="grupo">
+                        <label for="nombre">Nombre completo *</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Escribe tu nombre"
+                            required
+                            minlength="3"
+                        >
+                    </div>
+
+                    <div class="fila">
+                        <div class="grupo">
+                            <label for="correo">Correo electrónico *</label>
+                            <input
+                                type="email"
+                                id="correo"
+                                name="correo"
+                                placeholder="correo@ejemplo.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="grupo">
+                            <label for="telefono">Teléfono *</label>
+                            <input
+                                type="tel"
+                                id="telefono"
+                                name="telefono"
+                                placeholder="Tu número de contacto"
+                                required
+                                pattern="[0-9+() -]{7,20}"
+                                title="Ingresa un número de teléfono válido."
+                            >
+                        </div>
+                    </div>
+
+                    <div class="fila">
+                        <div class="grupo">
+                            <label for="dispositivo">Tipo de dispositivo *</label>
+                            <select id="dispositivo" name="dispositivo" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="Control Xbox">Control Xbox</option>
+                                <option value="Control PlayStation">Control PlayStation</option>
+                                <option value="Consola Xbox">Consola Xbox</option>
+                                <option value="Consola PlayStation">Consola PlayStation</option>
+                                <option value="Computadora">Computadora</option>
+                                <option value="Laptop">Laptop</option>
+                                <option value="Otro dispositivo">Otro dispositivo</option>
+                            </select>
+                        </div>
+
+                        <div class="grupo">
+                            <label for="servicio">Servicio solicitado *</label>
+                            <select id="servicio" name="servicio" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option value="Reparación">Reparación</option>
+                                <option value="Mantenimiento">Mantenimiento</option>
+                                <option value="Diagnóstico">Diagnóstico</option>
+                                <option value="Limpieza interna">Limpieza interna</option>
+                                <option value="Cambio de componentes">Cambio de componentes</option>
+                                <option value="Otro servicio">Otro servicio</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grupo">
+                        <label for="modelo">Marca y modelo del equipo</label>
+                        <input
+                            type="text"
+                            id="modelo"
+                            name="modelo"
+                            placeholder="Ej. Xbox Series X, DualSense, Lenovo..."
+                        >
+                    </div>
+
+                    <div class="grupo">
+                        <label for="descripcion">Describe el problema *</label>
+                        <textarea
+                            id="descripcion"
+                            name="descripcion"
+                            rows="4"
+                            placeholder="Describe qué sucede con tu dispositivo..."
+                            required
+                            minlength="10"
+                        ></textarea>
+                    </div>
+
+                    <div class="fila">
+                        <div class="grupo">
+                            <label for="fecha">Fecha de la cita *</label>
+                            <input
+                                type="date"
+                                id="fecha"
+                                name="fecha"
+                                required
+                            >
+                        </div>
+
+                        <div class="grupo">
+                            <label for="hora">Hora de la cita *</label>
+                            <select id="hora" name="hora" required>
+                                <option value="">Selecciona un horario</option>
+                                <option value="09:00">09:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">01:00 PM</option>
+                                <option value="14:00">02:00 PM</option>
+                                <option value="15:00">03:00 PM</option>
+                                <option value="16:00">04:00 PM</option>
+                                <option value="17:00">05:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <label class="aceptar">
+                        <input type="checkbox" id="aceptar" required>
+                        <span>
+                            Confirmo que los datos proporcionados
+                            son correctos.
+                        </span>
+                    </label>
+
+                    <button type="submit" class="boton-enviar">
+                        <span>Agendar mi cita</span>
+                        <span class="flecha">↗</span>
+                    </button>
+
+                    <p class="nota">
+                        * Todos los campos marcados son obligatorios.
+                    </p>
+
+                    <div id="mensaje" class="mensaje" role="status" aria-live="polite"></div>
+
+                </form>
+            </div>
+
+        </section>
+
+        <footer class="pie">
+            <p>© 2026 Punto de Reinicio</p>
+            <p>REPARA · MEJORA · REINICIA</p>
+        </footer>
+
+    </main>
+
+    <script>
+        const formulario = document.getElementById("formularioCita");
+        const fecha = document.getElementById("fecha");
+        const mensaje = document.getElementById("mensaje");
+
+        const hoy = new Date();
+        const anio = hoy.getFullYear();
+        const mes = String(hoy.getMonth() + 1).padStart(2, "0");
+        const dia = String(hoy.getDate()).padStart(2, "0");
+
+        fecha.min = `${anio}-${mes}-${dia}`;
+
+        formulario.addEventListener("submit", function(evento) {
+            evento.preventDefault();
+
+            if (!formulario.checkValidity()) {
+                formulario.reportValidity();
+                return;
+            }
+
+            const datos = new FormData(formulario);
+            const nombre = datos.get("nombre");
+            const servicio = datos.get("servicio");
+            const fechaCita = datos.get("fecha");
+            const hora = datos.get("hora");
+
+            mensaje.className = "mensaje exitoso";
+            mensaje.innerHTML = `
+                <strong>¡Solicitud registrada!</strong>
+                <span>Gracias, ${nombre}. Tu solicitud de ${servicio}
+                para el día ${fechaCita} a las ${hora} ha sido
+                registrada como demostración.</span>
+                <span>Esta página no envía ni almacena citas todavía.</span>
+            `;
+
+            formulario.reset();
+            fecha.min = `${anio}-${mes}-${dia}`;
+        });
+    </script>
+
+</body>
+</html>
